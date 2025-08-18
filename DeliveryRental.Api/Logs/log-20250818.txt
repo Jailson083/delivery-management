@@ -1,0 +1,405 @@
+[08:11:07 INF] Application starting
+[08:12:30 INF] Fetching all motorcycles with plate filter: BRA2E19
+[08:12:35 INF] Fetching all motorcycles. Plate filter: BRA2E19
+[08:12:37 INF] 1 motorcycles found.
+[08:13:10 INF] Fetching motorcycle with ID: "44a3fe71-6906-4d97-b198-1d2acea1825d"
+[08:13:10 INF] Fetching motorcycle with ID: "44a3fe71-6906-4d97-b198-1d2acea1825d"
+[08:13:28 INF] Fetching motorcycle with ID: "44a3fe71-6906-4d97-b198-1d2acea1825d"
+[08:13:32 INF] Fetching motorcycle with ID: "44a3fe71-6906-4d97-b198-1d2acea1825d"
+[08:14:41 INF] Updating plate of motorcycle ID "44a3fe71-6906-4d97-b198-1d2acea1825d" to TTY2247
+[08:14:47 INF] Updating plate for motorcycle ID: "44a3fe71-6906-4d97-b198-1d2acea1825d" to TTY2247
+[08:14:59 INF] Plate updated successfully for motorcycle ID: "44a3fe71-6906-4d97-b198-1d2acea1825d"
+[08:20:13 INF] Searching motorcycle with plate: TTY2247
+[08:20:19 INF] Fetching motorcycle by plate: TTY2247
+[08:21:16 INF] Attempting to delete motorcycle with ID: "7059a1ae-55b3-4ac2-a6dd-236933850537"
+[08:21:16 INF] Attempting to delete motorcycle ID: "7059a1ae-55b3-4ac2-a6dd-236933850537"
+[08:21:16 INF] Motorcycle ID: "7059a1ae-55b3-4ac2-a6dd-236933850537" deleted successfully.
+[08:22:12 INF] Attempting to delete motorcycle with ID: "d2c5a8e7-5f3d-4eaf-9c55-88b7d0d2cfe2"
+[08:22:15 INF] Attempting to delete motorcycle ID: "d2c5a8e7-5f3d-4eaf-9c55-88b7d0d2cfe2"
+[08:22:19 INF] Motorcycle ID: "d2c5a8e7-5f3d-4eaf-9c55-88b7d0d2cfe2" deleted successfully.
+[08:26:27 INF] Creating delivery driver with CNH: 98765432100
+[08:26:33 INF] Attempting to create a new delivery driver with CNPJ 12345678000190
+[08:26:38 INF] Saving CNH image for driver 32558672-ee6e-4ce0-8ed4-c34b280313a0
+[08:26:38 ERR] An unhandled exception has occurred while executing the request.
+System.FormatException: The input is not a valid Base-64 string as it contains a non-base 64 character, more than two padding characters, or an illegal character among the padding characters.
+   at System.Convert.FromBase64CharPtr(Char* inputPtr, Int32 inputLength)
+   at System.Convert.FromBase64String(String s)
+   at Mottu.Application.Services.DeliveryDriverService.SaveCnhImage(String base64, String driverId) in C:\Users\User\source\repos\Mottu\Mottu.Application\Interfaces\Services\DeliveryDriverService.cs:line 117
+   at Mottu.Application.Services.DeliveryDriverService.CreateAsync(CreateDeliveryDriverRequest request) in C:\Users\User\source\repos\Mottu\Mottu.Application\Interfaces\Services\DeliveryDriverService.cs:line 39
+   at DeliveryDriverController.Create(CreateDeliveryDriverRequest request) in C:\Users\User\source\repos\Mottu\Mottu.Api\Controllers\DeliveryDriverController.cs:line 23
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+[08:31:13 INF] Application starting
+[08:31:47 INF] Creating delivery driver with CNH: 98765432100
+[08:31:52 INF] Attempting to create a new delivery driver with CNPJ 12345678000190
+[08:32:00 INF] Saving CNH image for driver 523ec460-8e81-45c5-930d-af6700b592b2
+[08:32:01 ERR] An unhandled exception has occurred while executing the request.
+System.FormatException: The input is not a valid Base-64 string as it contains a non-base 64 character, more than two padding characters, or an illegal character among the padding characters.
+   at System.Convert.FromBase64CharPtr(Char* inputPtr, Int32 inputLength)
+   at System.Convert.FromBase64String(String s)
+   at Mottu.Application.Services.DeliveryDriverService.SaveCnhImage(String base64, String driverId) in C:\Users\User\source\repos\Mottu\Mottu.Application\Interfaces\Services\DeliveryDriverService.cs:line 123
+   at Mottu.Application.Services.DeliveryDriverService.CreateAsync(CreateDeliveryDriverRequest request) in C:\Users\User\source\repos\Mottu\Mottu.Application\Interfaces\Services\DeliveryDriverService.cs:line 39
+   at DeliveryDriverController.Create(CreateDeliveryDriverRequest request) in C:\Users\User\source\repos\Mottu\Mottu.Api\Controllers\DeliveryDriverController.cs:line 23
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+[08:32:48 INF] Creating delivery driver with CNH: 98765432100
+[08:32:53 INF] Attempting to create a new delivery driver with CNPJ 12345678000199
+[08:32:57 INF] Saving CNH image for driver b5c62e7e-3ee6-4c69-a78c-795ed1c56e7d
+[08:32:57 INF] CNH image saved at C:\Users\User\source\repos\Mottu\Mottu.Api\wwwroot\uploads\cnh\b5c62e7e-3ee6-4c69-a78c-795ed1c56e7d.png
+[08:33:00 INF] Delivery driver "dee65604-6406-4c56-a2c4-c42d5e7519f2" created successfully.
+[08:36:34 INF] Retrieving all delivery drivers
+[08:36:38 INF] Fetching all delivery drivers.
+[08:36:40 INF] 1 drivers found.
+[08:37:35 INF] Retrieving delivery driver with ID: "dee65604-6406-4c56-a2c4-c42d5e7519f2"
+[08:37:39 INF] Fetching delivery driver by ID: "dee65604-6406-4c56-a2c4-c42d5e7519f2"
+[08:44:14 INF] Creating rental contract for driver "3f8a85f4-5717-4562-b3fc-2c963f66afa6" and motorcycle "097d51f0-a08d-4435-af80-41514f985d8f"
+[08:44:16 INF] Creating rental contract for driver "3f8a85f4-5717-4562-b3fc-2c963f66afa6" and motorcycle "097d51f0-a08d-4435-af80-41514f985d8f"
+[08:46:43 INF] Application starting
+[08:49:30 INF] Creating rental contract for driver "dee65604-6406-4c56-a2c4-c42d5e7519f2" and motorcycle "44a3fe71-6906-4d97-b198-1d2acea1825d"
+[08:49:34 INF] Creating rental contract for driver "dee65604-6406-4c56-a2c4-c42d5e7519f2" and motorcycle "44a3fe71-6906-4d97-b198-1d2acea1825d"
+[08:49:58 INF] Rental contract "24cc6979-6435-442e-b4a2-5609e8f4a155" created successfully
+[08:53:26 INF] Finalizing rental contract with ID: "24cc6979-6435-442e-b4a2-5609e8f4a155"
+[08:53:30 INF] Finalizing rental contract "24cc6979-6435-442e-b4a2-5609e8f4a155"
+[08:53:32 ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: ReturnDate cannot be before StartDate.
+   at Mottu.Domain.Entities.RentalContract.FinalizeRental(DateTime returnDate) in C:\Users\User\source\repos\Mottu\Mottu.Domain\Entities\RentalContract.cs:line 39
+   at Mottu.Application.Services.RentalContractService.FinalizeAsync(Guid contractId, DateTime returnDate) in C:\Users\User\source\repos\Mottu\Mottu.Application\Interfaces\Services\1RentalContractService.cs:line 65
+   at RentalContractController.Finalize(Guid id, FinalizeRentalContractRequest request) in C:\Users\User\source\repos\Mottu\Mottu.Api\Controllers\RentalContractController.cs:line 53
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+[08:54:23 INF] Finalizing rental contract with ID: "24cc6979-6435-442e-b4a2-5609e8f4a155"
+[08:54:25 INF] Finalizing rental contract "24cc6979-6435-442e-b4a2-5609e8f4a155"
+[08:54:28 ERR] Failed executing DbCommand (4ms) [Parameters=[@p8='?' (DbType = Guid), @p0='?' (DbType = Guid), @p1='?' (DbType = DateTime), @p2='?' (DbType = DateTime), @p3='?' (DbType = Guid), @p4='?' (DbType = Int32), @p5='?' (DbType = DateTime), @p6='?' (DbType = DateTime), @p7='?' (DbType = Decimal)], CommandType='"Text"', CommandTimeout='30']
+UPDATE rental_contracts SET "DeliveryDriverId" = @p0, "EndDate" = @p1, "ExpectedEndDate" = @p2, "MotorcycleId" = @p3, "Plan" = @p4, "ReturnDate" = @p5, "StartDate" = @p6, "TotalCost" = @p7
+WHERE "Id" = @p8;
+[08:54:28 ERR] An exception occurred in the database while saving changes for context type 'Mottu.Infrastructure.Data.MottuDbContext'.
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> System.ArgumentException: Cannot write DateTime with Kind=Unspecified to PostgreSQL type 'timestamp with time zone', only UTC is supported. Note that it's not possible to mix DateTimes with different Kinds in an array, range, or multirange. (Parameter 'value')
+   at Npgsql.Internal.Converters.DateTimeConverterResolver`1.Get(DateTime value, Nullable`1 expectedPgTypeId, Boolean validateOnly)
+   at Npgsql.Internal.Converters.DateTimeConverterResolver.<>c.<CreateResolver>b__0_0(DateTimeConverterResolver`1 resolver, DateTime value, Nullable`1 expectedPgTypeId)
+   at Npgsql.Internal.Converters.DateTimeConverterResolver`1.Get(T value, Nullable`1 expectedPgTypeId)
+   at Npgsql.Internal.PgConverterResolver`1.GetAsObjectInternal(PgTypeInfo typeInfo, Object value, Nullable`1 expectedPgTypeId)
+   at Npgsql.Internal.PgResolverTypeInfo.GetResolutionAsObject(Object value, Nullable`1 expectedPgTypeId)
+   at Npgsql.Internal.PgTypeInfo.GetObjectResolution(Object value)
+   at Npgsql.NpgsqlParameter.ResolveConverter(PgTypeInfo typeInfo)
+   at Npgsql.NpgsqlParameter.ResolveTypeInfo(PgSerializerOptions options)
+   at Npgsql.NpgsqlParameterCollection.ProcessParameters(PgSerializerOptions options, Boolean validateValues, CommandType commandType)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChangesAsync(IList`1 entries, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> System.ArgumentException: Cannot write DateTime with Kind=Unspecified to PostgreSQL type 'timestamp with time zone', only UTC is supported. Note that it's not possible to mix DateTimes with different Kinds in an array, range, or multirange. (Parameter 'value')
+   at Npgsql.Internal.Converters.DateTimeConverterResolver`1.Get(DateTime value, Nullable`1 expectedPgTypeId, Boolean validateOnly)
+   at Npgsql.Internal.Converters.DateTimeConverterResolver.<>c.<CreateResolver>b__0_0(DateTimeConverterResolver`1 resolver, DateTime value, Nullable`1 expectedPgTypeId)
+   at Npgsql.Internal.Converters.DateTimeConverterResolver`1.Get(T value, Nullable`1 expectedPgTypeId)
+   at Npgsql.Internal.PgConverterResolver`1.GetAsObjectInternal(PgTypeInfo typeInfo, Object value, Nullable`1 expectedPgTypeId)
+   at Npgsql.Internal.PgResolverTypeInfo.GetResolutionAsObject(Object value, Nullable`1 expectedPgTypeId)
+   at Npgsql.Internal.PgTypeInfo.GetObjectResolution(Object value)
+   at Npgsql.NpgsqlParameter.ResolveConverter(PgTypeInfo typeInfo)
+   at Npgsql.NpgsqlParameter.ResolveTypeInfo(PgSerializerOptions options)
+   at Npgsql.NpgsqlParameterCollection.ProcessParameters(PgSerializerOptions options, Boolean validateValues, CommandType commandType)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChangesAsync(IList`1 entries, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+[08:54:28 ERR] An unhandled exception has occurred while executing the request.
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> System.ArgumentException: Cannot write DateTime with Kind=Unspecified to PostgreSQL type 'timestamp with time zone', only UTC is supported. Note that it's not possible to mix DateTimes with different Kinds in an array, range, or multirange. (Parameter 'value')
+   at Npgsql.Internal.Converters.DateTimeConverterResolver`1.Get(DateTime value, Nullable`1 expectedPgTypeId, Boolean validateOnly)
+   at Npgsql.Internal.Converters.DateTimeConverterResolver.<>c.<CreateResolver>b__0_0(DateTimeConverterResolver`1 resolver, DateTime value, Nullable`1 expectedPgTypeId)
+   at Npgsql.Internal.Converters.DateTimeConverterResolver`1.Get(T value, Nullable`1 expectedPgTypeId)
+   at Npgsql.Internal.PgConverterResolver`1.GetAsObjectInternal(PgTypeInfo typeInfo, Object value, Nullable`1 expectedPgTypeId)
+   at Npgsql.Internal.PgResolverTypeInfo.GetResolutionAsObject(Object value, Nullable`1 expectedPgTypeId)
+   at Npgsql.Internal.PgTypeInfo.GetObjectResolution(Object value)
+   at Npgsql.NpgsqlParameter.ResolveConverter(PgTypeInfo typeInfo)
+   at Npgsql.NpgsqlParameter.ResolveTypeInfo(PgSerializerOptions options)
+   at Npgsql.NpgsqlParameterCollection.ProcessParameters(PgSerializerOptions options, Boolean validateValues, CommandType commandType)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChangesAsync(IList`1 entries, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Mottu.Infrastructure.Repositories.RentalContractRepository.UpdateAsync(RentalContract rentalContract) in C:\Users\User\source\repos\Mottu\Mottu.Infrastructure\Repositories\RentalContractRepository.cs:line 31
+   at Mottu.Application.Services.RentalContractService.FinalizeAsync(Guid contractId, DateTime returnDate) in C:\Users\User\source\repos\Mottu\Mottu.Application\Interfaces\Services\1RentalContractService.cs:line 66
+   at RentalContractController.Finalize(Guid id, FinalizeRentalContractRequest request) in C:\Users\User\source\repos\Mottu\Mottu.Api\Controllers\RentalContractController.cs:line 53
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+[08:56:31 INF] Application starting
+[08:57:15 INF] Finalizing rental contract with ID: "24cc6979-6435-442e-b4a2-5609e8f4a155"
+[08:57:19 INF] Finalizing rental contract "24cc6979-6435-442e-b4a2-5609e8f4a155"
+[08:57:39 INF] Rental contract "24cc6979-6435-442e-b4a2-5609e8f4a155" finalized successfully with total cost 186.00
+[09:05:06 INF] Fetching rental contract with ID: "24cc6979-6435-442e-b4a2-5609e8f4a155"
+[09:05:09 INF] Fetching rental contract by ID "24cc6979-6435-442e-b4a2-5609e8f4a155"
+[11:25:27 INF] Application starting
+[11:47:49 INF] Application starting
+[12:39:38 INF] Application starting
+[12:52:58 INF] Application starting
+[12:55:00 INF] Application starting
+[12:57:31 INF] Application starting
+[12:59:13 INF] Application starting
+[13:00:38 INF] Creating delivery driver with CNH: 45678912300
+[13:00:43 INF] Attempting to create a new delivery driver with CNPJ 12345678900011
+[13:00:51 INF] Saving CNH image for driver e607d90e-1d63-4d68-bf24-d4689ac884f2
+[13:00:51 INF] CNH image saved at C:\Users\User\source\repos\Mottu\Mottu.Api\wwwroot\uploads\cnh\e607d90e-1d63-4d68-bf24-d4689ac884f2.png
+[13:00:55 INF] Delivery driver "584df4e3-4677-454b-80db-1cb7c1f7a3a0" created successfully.
+[14:23:27 INF] Application starting
+[14:25:16 INF] Creating motorcycle with plate: ABC1D23
+[14:25:24 INF] Motorcycle "fe9b355e-9067-41e7-bd07-14d3ac5500e5" created. Publishing to message bus.
+[14:27:54 INF] Creating motorcycle with plate: ABC1D23
+[14:27:54 WRN] Plate already exists: ABC1D23
+[14:27:58 WRN] Conflict creating motorcycle
+DeliveryRental.Application.Exceptions.ConflictException: Plate already exists.
+   at DeliveryRental.Application.Services.MotorcycleService.CreateAsync(CreateMotorcycleRequest request) in C:\Users\User\source\repos\Mottu\Mottu.Application\Interfaces\Services\MotorcycleService.cs:line 90
+   at MotorcycleController.Create(CreateMotorcycleRequest request) in C:\Users\User\source\repos\Mottu\Mottu.Api\Controllers\MotorcycleController.cs:line 24
+[14:31:25 INF] Creating motorcycle with plate: XXX7878
+[14:31:25 INF] Motorcycle "e88d4c14-2e32-4620-aa8b-eaa4256dce5f" created. Publishing to message bus.
+[14:54:45 INF] Application starting
+[14:55:57 INF] Creating motorcycle with plate: ABC1D73
+[14:55:59 INF] Motorcycle "bf9aaf30-a1b5-4d80-b8a8-ca89931a8964" created. Publishing to message bus.
+[15:00:00 INF] Creating motorcycle with plate: JJJ2527
+[15:00:00 INF] Motorcycle "b786bb27-3fcb-4dfb-b689-ed4ce3be7c1e" created. Publishing to message bus.
+[15:14:42 INF] Fetching all motorcycles with plate filter: JJJ2527
+[15:14:42 INF] Fetching all motorcycles. Plate filter: JJJ2527
+[15:14:42 INF] 1 motorcycles found.
+[15:15:06 INF] Fetching motorcycle with ID: "b786bb27-3fcb-4dfb-b689-ed4ce3be7c1e"
+[15:15:06 INF] Fetching motorcycle with ID: "b786bb27-3fcb-4dfb-b689-ed4ce3be7c1e"
+[15:15:35 INF] Attempting to delete motorcycle with ID: "e2e4dabe-6782-4d67-8a50-7d8c3185ef00"
+[15:15:35 INF] Attempting to delete motorcycle ID: "e2e4dabe-6782-4d67-8a50-7d8c3185ef00"
+[15:15:35 INF] Motorcycle ID: "e2e4dabe-6782-4d67-8a50-7d8c3185ef00" deleted successfully.
+[15:16:10 INF] Updating plate of motorcycle ID "e2e4dabe-6782-4d67-8a50-7d8c3185ef00" to KKK2425
+[15:16:10 INF] Updating plate for motorcycle ID: "e2e4dabe-6782-4d67-8a50-7d8c3185ef00" to KKK2425
+[15:16:10 WRN] Motorcycle not found for ID: "e2e4dabe-6782-4d67-8a50-7d8c3185ef00"
+[15:16:10 WRN] Motorcycle not found when updating plate
+System.Collections.Generic.KeyNotFoundException: Motorcycle not found.
+   at DeliveryRental.Application.Services.MotorcycleService.UpdatePlateAsync(Guid id, UpdateMotorcyclePlateRequest request) in C:\Users\User\source\repos\Mottu\Mottu.Application\Interfaces\Services\MotorcycleService.cs:line 134
+   at MotorcycleController.UpdatePlate(Guid id, UpdateMotorcyclePlateRequest request) in C:\Users\User\source\repos\Mottu\Mottu.Api\Controllers\MotorcycleController.cs:line 69
+[15:16:40 INF] Updating plate of motorcycle ID "d2c5a8e7-5f3d-4eaf-9c55-88b7d0d2cfe1" to KKK2425
+[15:16:40 INF] Updating plate for motorcycle ID: "d2c5a8e7-5f3d-4eaf-9c55-88b7d0d2cfe1" to KKK2425
+[15:16:40 INF] Plate updated successfully for motorcycle ID: "d2c5a8e7-5f3d-4eaf-9c55-88b7d0d2cfe1"
+[15:17:38 INF] Searching motorcycle with plate: KKK2425
+[15:17:38 INF] Fetching motorcycle by plate: KKK2425
+[15:27:45 INF] Creating delivery driver with CNH: 12345678900
+[15:27:45 INF] Attempting to create a new delivery driver with CNPJ 12345678000199
+[15:27:46 WRN] CNPJ 12345678000199 already exists.
+[15:27:46 ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: CNPJ already registered.
+   at DeliveryRental.Application.Services.DeliveryDriverService.CreateAsync(CreateDeliveryDriverRequest request) in C:\Users\User\source\repos\Mottu\Mottu.Application\Interfaces\Services\DeliveryDriverService.cs:line 28
+   at DeliveryDriverController.Create(CreateDeliveryDriverRequest request) in C:\Users\User\source\repos\Mottu\Mottu.Api\Controllers\DeliveryDriverController.cs:line 21
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+[15:28:07 INF] Creating delivery driver with CNH: 12345678900
+[15:28:07 INF] Attempting to create a new delivery driver with CNPJ 12345678000171
+[15:28:07 INF] Saving CNH image for driver 16b56d57-d6b6-4f6b-b0c0-3bc98b9348ab
+[15:28:07 INF] CNH image saved at C:\Users\User\source\repos\Mottu\Mottu.Api\wwwroot\uploads\cnh\16b56d57-d6b6-4f6b-b0c0-3bc98b9348ab.png
+[15:28:07 INF] Delivery driver "1e4d011b-6d4b-4933-84c5-e2a17b1cb85b" created successfully.
+[15:28:34 INF] Retrieving all delivery drivers
+[15:28:34 INF] Fetching all delivery drivers.
+[15:28:34 INF] 3 drivers found.
+[15:28:55 INF] Retrieving delivery driver with ID: "dee65604-6406-4c56-a2c4-c42d5e7519f2"
+[15:28:55 INF] Fetching delivery driver by ID: "dee65604-6406-4c56-a2c4-c42d5e7519f2"
+[15:30:17 INF] Creating rental contract for driver "dee65604-6406-4c56-a2c4-c42d5e7519f2" and motorcycle "097d51f0-a08d-4435-af80-41514f985d8f"
+[15:30:17 INF] Creating rental contract for driver "dee65604-6406-4c56-a2c4-c42d5e7519f2" and motorcycle "097d51f0-a08d-4435-af80-41514f985d8f"
+[15:30:17 INF] Rental contract "309aaf97-2d84-4e35-8e9d-93c64e5473a6" created successfully
+[15:31:06 INF] Finalizing rental contract with ID: "dee65604-6406-4c56-a2c4-c42d5e7519f2"
+[15:31:06 INF] Finalizing rental contract "dee65604-6406-4c56-a2c4-c42d5e7519f2"
+[15:31:06 ERR] Rental contract not found: "dee65604-6406-4c56-a2c4-c42d5e7519f2"
+[15:31:06 WRN] Contract not found
+System.Collections.Generic.KeyNotFoundException: Rental contract not found
+   at DeliveryRental.Application.Services.RentalContractService.FinalizeAsync(Guid contractId, DateTime returnDate) in C:\Users\User\source\repos\Mottu\Mottu.Application\Interfaces\Services\1RentalContractService.cs:line 62
+   at RentalContractController.Finalize(Guid id, FinalizeRentalContractRequest request) in C:\Users\User\source\repos\Mottu\Mottu.Api\Controllers\RentalContractController.cs:line 53
+[15:39:12 INF] Finalizing rental contract with ID: "24cc6979-6435-442e-b4a2-5609e8f4a155"
+[15:39:12 INF] Finalizing rental contract "24cc6979-6435-442e-b4a2-5609e8f4a155"
+[15:39:12 ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: ReturnDate cannot be before StartDate.
+   at DeliveryRental.Domain.Entities.RentalContract.FinalizeRental(DateTime returnDate) in C:\Users\User\source\repos\Mottu\Mottu.Domain\Entities\RentalContract.cs:line 39
+   at DeliveryRental.Application.Services.RentalContractService.FinalizeAsync(Guid contractId, DateTime returnDate) in C:\Users\User\source\repos\Mottu\Mottu.Application\Interfaces\Services\1RentalContractService.cs:line 70
+   at RentalContractController.Finalize(Guid id, FinalizeRentalContractRequest request) in C:\Users\User\source\repos\Mottu\Mottu.Api\Controllers\RentalContractController.cs:line 53
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+[15:40:10 INF] Finalizing rental contract with ID: "24cc6979-6435-442e-b4a2-5609e8f4a155"
+[15:40:10 INF] Finalizing rental contract "24cc6979-6435-442e-b4a2-5609e8f4a155"
+[15:40:10 INF] Rental contract "24cc6979-6435-442e-b4a2-5609e8f4a155" finalized successfully with total cost 186.00
+[15:40:34 INF] Fetching rental contract with ID: "24cc6979-6435-442e-b4a2-5609e8f4a155"
+[15:40:34 INF] Fetching rental contract by ID "24cc6979-6435-442e-b4a2-5609e8f4a155"
+[17:00:12 INF] Application starting
+[17:02:22 INF] Application starting
+[17:04:24 INF] Application starting
+[17:22:22 INF] Application starting
+[17:25:19 INF] Creating motorcycle with plate: ABC-1234
+[17:25:21 INF] Motorcycle "33b6790e-fcef-435a-9268-2db3dc3480d4" created. Publishing to message bus.
+[17:25:53 INF] Fetching all motorcycles with plate filter: ABC-1234
+[17:25:53 INF] Fetching all motorcycles. Plate filter: ABC-1234
+[17:25:54 INF] 1 motorcycles found.
+[17:26:16 INF] Fetching motorcycle with ID: "33b6790e-fcef-435a-9268-2db3dc3480d4"
+[17:26:16 INF] Fetching motorcycle with ID: "33b6790e-fcef-435a-9268-2db3dc3480d4"
+[17:31:26 INF] Attempting to delete motorcycle with ID: "d2c5a8e7-5f3d-4eaf-9c55-88b7d0d2cfe1"
+[17:31:26 INF] Attempting to delete motorcycle ID: "d2c5a8e7-5f3d-4eaf-9c55-88b7d0d2cfe1"
+[17:31:26 INF] Motorcycle ID: "d2c5a8e7-5f3d-4eaf-9c55-88b7d0d2cfe1" deleted successfully.
+[17:32:09 INF] Updating plate of motorcycle ID "33b6790e-fcef-435a-9268-2db3dc3480d4" to ZAZ1045
+[17:32:09 INF] Updating plate for motorcycle ID: "33b6790e-fcef-435a-9268-2db3dc3480d4" to ZAZ1045
+[17:32:09 INF] Plate updated successfully for motorcycle ID: "33b6790e-fcef-435a-9268-2db3dc3480d4"
+[17:32:39 INF] Searching motorcycle with plate: ZAZ1045
+[17:32:39 INF] Fetching motorcycle by plate: ZAZ1045
+[17:33:52 INF] Creating delivery driver with CNH: 12345678901
+[17:33:52 INF] Attempting to create a new delivery driver with CNPJ 12345678000155
+[17:33:52 INF] Saving CNH image for driver c4719aed-f26a-43eb-a446-3564889be228
+[17:33:52 INF] CNH image saved at C:\Users\User\source\repos\DeliveryRental\DeliveryRental.Api\wwwroot\uploads\cnh\c4719aed-f26a-43eb-a446-3564889be228.png
+[17:33:52 INF] Delivery driver "b19c49a7-b742-4f81-baf1-1720b3fbb00b" created successfully.
+[17:34:21 INF] Retrieving all delivery drivers
+[17:34:21 INF] Fetching all delivery drivers.
+[17:34:21 INF] 4 drivers found.
+[17:34:35 INF] Retrieving delivery driver with ID: "b19c49a7-b742-4f81-baf1-1720b3fbb00b"
+[17:34:35 INF] Fetching delivery driver by ID: "b19c49a7-b742-4f81-baf1-1720b3fbb00b"
+[17:35:45 INF] Creating rental contract for driver "097d51f0-a08d-4435-af80-41514f985d8f" and motorcycle "097d51f0-a08d-4435-af80-41514f985d8f"
+[17:35:45 INF] Creating rental contract for driver "097d51f0-a08d-4435-af80-41514f985d8f" and motorcycle "097d51f0-a08d-4435-af80-41514f985d8f"
+[17:35:45 WRN] Invalid request data when creating contract
+System.ArgumentException: Delivery driver not found.
+   at DeliveryRental.Application.Services.RentalContractService.CreateAsync(Guid driverId, Guid motorcycleId, DateTime ignoredStartDate, RentalPlan plan) in C:\Users\User\source\repos\DeliveryRental\DeliveryRental.Application\Interfaces\Services\1RentalContractService.cs:line 32
+   at RentalContractController.Create(RentalContractRequest request) in C:\Users\User\source\repos\DeliveryRental\DeliveryRental.Api\Controllers\RentalContractController.cs:line 27
+[17:36:54 INF] Creating rental contract for driver "dee65604-6406-4c56-a2c4-c42d5e7519f2" and motorcycle "097d51f0-a08d-4435-af80-41514f985d8f"
+[17:36:54 INF] Creating rental contract for driver "dee65604-6406-4c56-a2c4-c42d5e7519f2" and motorcycle "097d51f0-a08d-4435-af80-41514f985d8f"
+[17:36:54 WRN] Business rule violation when creating contract
+System.InvalidOperationException: This motorcycle already has an active rental contract.
+   at DeliveryRental.Application.Services.RentalContractService.CreateAsync(Guid driverId, Guid motorcycleId, DateTime ignoredStartDate, RentalPlan plan) in C:\Users\User\source\repos\DeliveryRental\DeliveryRental.Application\Interfaces\Services\1RentalContractService.cs:line 39
+   at RentalContractController.Create(RentalContractRequest request) in C:\Users\User\source\repos\DeliveryRental\DeliveryRental.Api\Controllers\RentalContractController.cs:line 27
+[17:37:37 INF] Creating rental contract for driver "dee65604-6406-4c56-a2c4-c42d5e7519f2" and motorcycle "44a3fe71-6906-4d97-b198-1d2acea1825d"
+[17:37:37 INF] Creating rental contract for driver "dee65604-6406-4c56-a2c4-c42d5e7519f2" and motorcycle "44a3fe71-6906-4d97-b198-1d2acea1825d"
+[17:37:37 INF] Rental contract "4fb69285-f2f0-40b6-89a8-7b9bca03d9d7" created successfully
+[17:41:27 INF] Finalizing rental contract with ID: "4fb69285-f2f0-40b6-89a8-7b9bca03d9d7"
+[17:41:27 INF] Finalizing rental contract "4fb69285-f2f0-40b6-89a8-7b9bca03d9d7"
+[17:41:27 ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: ReturnDate cannot be before StartDate.
+   at DeliveryRental.Domain.Entities.RentalContract.FinalizeRental(DateTime returnDate) in C:\Users\User\source\repos\DeliveryRental\DeliveryRental.Domain\Entities\RentalContract.cs:line 39
+   at DeliveryRental.Application.Services.RentalContractService.FinalizeAsync(Guid contractId, DateTime returnDate) in C:\Users\User\source\repos\DeliveryRental\DeliveryRental.Application\Interfaces\Services\1RentalContractService.cs:line 70
+   at RentalContractController.Finalize(Guid id, FinalizeRentalContractRequest request) in C:\Users\User\source\repos\DeliveryRental\DeliveryRental.Api\Controllers\RentalContractController.cs:line 53
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+[17:42:03 INF] Finalizing rental contract with ID: "4fb69285-f2f0-40b6-89a8-7b9bca03d9d7"
+[17:42:03 INF] Finalizing rental contract "4fb69285-f2f0-40b6-89a8-7b9bca03d9d7"
+[17:42:03 INF] Rental contract "4fb69285-f2f0-40b6-89a8-7b9bca03d9d7" finalized successfully with total cost 66.00
+[17:42:28 INF] Fetching rental contract with ID: "4fb69285-f2f0-40b6-89a8-7b9bca03d9d7"
+[17:42:28 INF] Fetching rental contract by ID "4fb69285-f2f0-40b6-89a8-7b9bca03d9d7"
+[17:43:08 INF] Creating motorcycle with plate: BBG2789
+[17:43:08 INF] Motorcycle "9a6c8316-e826-446e-a7eb-022464643169" created. Publishing to message bus.
